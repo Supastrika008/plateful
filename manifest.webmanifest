@@ -1,0 +1,14 @@
+{
+  "name": "Plateful",
+  "short_name": "Plateful",
+  "description": "A weight-loss food log for dining hall meals.",
+  "start_url": "./#log",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#E9EFEB",
+  "theme_color": "#1D5C46",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
